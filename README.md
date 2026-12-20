@@ -14,6 +14,12 @@
 **dotshell** swaps the Windows taskbar for three quiet surfaces: a **notch** at the top, a **dock** at the bottom and a **status pill** in the corner. Everything is black, graphite and one red accent, with dot-matrix type. It runs as a single small Rust process with no polling and no GPU load.
 
 <p align="center">
+  <img src="docs/screens/demo.gif" alt="dotshell demo: volume in the notch, then the control centre" width="100%">
+</p>
+
+<p align="center"><sub>VOLUME SHOWS IN THE NOTCH · THE PILL OPENS THE CONTROL CENTRE</sub></p>
+
+<p align="center">
   <img src="docs/screens/desktop.png" alt="dotshell desktop" width="100%">
 </p>
 
